@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8c9df">
+<title>إلى رورتي ♡</title>
+<style>
+:root{--pink:#f5a9c9;--rose:#bd5d91;--plum:#805078;--lav:#d9c4f2;--cream:#fff8fc}
+*{box-sizing:border-box}
+body{margin:0;color:#754c68;font-family:Tahoma,Arial,sans-serif;background:linear-gradient(145deg,#fff0f6,#f8d6e7 48%,#eee2ff);min-height:100vh;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(55px);opacity:.45;width:260px;height:260px}
+body:before{background:#ffacd0;top:-80px;right:-70px}body:after{background:#cbb2f2;bottom:-80px;left:-70px}
+main{width:min(850px,93%);margin:24px auto 50px}
+.panel{background:#ffffffb8;border:1px solid #fff;border-radius:26px;padding:24px;margin:16px 0;box-shadow:0 12px 38px #9f5d8020;backdrop-filter:blur(10px)}
+.hero{text-align:center;padding:44px 22px 36px}
+.kicker{font-size:12px;letter-spacing:2px;color:#a56d91}
+h1{font-size:clamp(38px,9vw,66px);color:#b75589;margin:14px 0}
+h2{font-size:23px;color:#ad5b89;margin:0 0 14px}
+p{line-height:2}
+.sub{max-width:600px;margin:0 auto 22px;font-size:17px}
+button,.btn{border:0;border-radius:999px;padding:13px 22px;background:linear-gradient(120deg,#ec91b9,#b99ae8);color:white;font-size:15px;font-weight:bold;cursor:pointer;box-shadow:0 7px 20px #b85b9130;text-decoration:none;display:inline-block}
+button.secondary{background:#fff;color:#a65381;border:1px solid #efc5da;box-shadow:none}
+button:active{transform:scale(.98)}
+.small{font-size:13px;color:#9b718d}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{background:#fff8fc;border:1px solid #f5d7e6;border-radius:18px;padding:16px;text-align:center}
+.tile b{display:block;color:#a64f7c;font-size:24px;margin-bottom:5px}
+.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}
+.timebox{background:#fff5fa;border:1px solid #f2d1e2;border-radius:16px;padding:12px 4px}
+.timebox strong{display:block;font-size:clamp(23px,6vw,34px);color:#a84f80;font-variant-numeric:tabular-nums}
+.timebox span{font-size:12px;color:#9a6b88}
+.letter{white-space:pre-line;line-height:2.15;font-size:16px;text-align:right}
+.hidden{display:none!important}
+.envelope{font-size:62px;cursor:pointer;display:inline-block;transition:.3s}
+.envelope:hover{transform:translateY(-5px) rotate(-4deg)}
+.reveal{background:#fff7fb;border-radius:18px;padding:16px;margin-top:14px;line-height:2}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.month{background:#fff7fb;border-radius:16px;padding:14px;text-align:center;border:1px solid #f4d9e7}
+.month span{font-size:25px}
+.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.reason{border:1px solid #f0cddd;background:#fff8fc;color:#87516f;border-radius:15px;padding:14px;min-height:58px}
+footer{text-align:center;padding:20px;color:#9b718d;font-size:13px}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#87516f;color:white;border-radius:30px;padding:10px 18px;opacity:0;transition:.3s;pointer-events:none}
+#toast.show{opacity:1}
+.petal{position:fixed;top:-30px;pointer-events:none;animation:fall linear forwards;z-index:5}
+@keyframes fall{to{transform:translateY(110vh) rotate(450deg);opacity:.15}}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:repeat(2,1fr)}.panel{padding:19px}.reasons{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<section class="panel hero">
+<div class="kicker">A LITTLE SURPRISE, MADE JUST FOR YOU</div>
+<h1>إلى رورتي ♡</h1>
+<p class="sub">ست شهور من الحكاية والتفاصيل الصغيرة… واللي جاي أجمل بإذن الله 🌷</p>
+<button id="start">افتحي مفاجأتك</button>
+<p class="small">اضغطي عشان تبدأ الموسيقى وتظهر المفاجأة</p>
+<div style="margin-top:18px"><button class="secondary" id="music">🎵 أغنية إحساسي معاك</button></div>
+<p class="small">لو الموسيقى ما اشتغلتش، الزر هيفتح صفحة البحث عن الأغنية على يوتيوب.</p>
+</section>
+
+<section class="panel">
+<h2>ست شهور من الحكاية ⏳</h2>
+<p>مش لازم نفتكر اليوم بالضبط عشان نحتفل بحاجة حلوة. ست شهور ليهم مكانتهم وذكرياتهم.</p>
+<div class="grid">
+<div class="tile"><b>6</b><span>شهور مع بعض</span></div>
+<div class="tile"><b>♡</b><span>حكاية لسه مكملة</span></div>
+</div>
+<h2 style="margin-top:22px">عداد لحظتنا ✨</h2>
+<p class="small">العداد ده بيحسب من لحظة فتح المفاجأة، مش تاريخ بداية علاقتكم.</p>
+<div class="timer">
+<div class="timebox"><strong id="days">0</strong><span>أيام</span></div>
+<div class="timebox"><strong id="hours">00</strong><span>ساعات</span></div>
+<div class="timebox"><strong id="mins">00</strong><span>دقائق</span></div>
+<div class="timebox"><strong id="secs">00</strong><span>ثواني</span></div>
+</div>
+</section>
+
+<section class="panel">
+<h2>جواب صغير ليكي 💌</h2>
+<div style="text-align:center"><div class="envelope" id="envelope" role="button" tabindex="0">💌</div><div class="small">اضغطي على الظرف عشان تفتحيه</div></div>
+<div id="letter" class="reveal hidden letter">يا بنوتي عايز اقولك انك متخليش التعب ياخد منك اكتر من حقه وانك تهوني على نفسك شوية مهما كان اللي مضايقك ومهما كانت الافكار اللي شاغلة بالك مش عايزك تفضلي تفكري فيها لحد ما تتعبي نفسك اكتر من كده خدي الامور واحدة واحدة ومتشغليش بالك بكل حاجة في نفس الوقت عارف ان ساعات الواحد بيبقى محتاج يبعد عن كل حاجة شوية ويقعد مع نفسه من غير دوشة ولا اسئلة ولا اي ضغط وده حقك جدا بس متخليش الزعل يقنعك ان مفيش حاجة حلوة مستنياكي وان الايام كلها شبه بعضها لان والله لسه في حاجات جميلة كتير ربنا مخبيها ليكي ولسه هتضحكي من قلبك وهتعيشي ايام تتمني انها متخلصش
+
+وافتكري دايما قول ربنا سبحانه وتعالى ﴿ان معي ربي سيهدين﴾ خلي الاية دي في قلبك كل ما تحسي انك تايهة او مش عارفة تعملي ايه وافتكري كمان ﴿وهو معكم اين ما كنتم﴾ ربنا شايف تعبك وسامع دعاءك وعارف كل حاجة جواكي حتى لو مش قادرة تحكيها
+
+وعايزك تعرفي ان مش مطلوب منك تبقي كويسة طول الوقت ولا تفضلي تضحكي عشان محدش يقلق عليكي خدي راحتك وعبري عن اللي جواكي ومتخافيش من انك تكوني مش احسن حاجة النهارده انا بحب اشوفك مرتاحة ومبسوطة وعايزك تهتمي بنفسك وبقلبك ومتديش لاي حاجة فرصة انها تطفي النور اللي جواكي ولو في حاجة مضايقاكي احكيلي براحتك انا هسمعك ومش هزهق من كلامك ولا من تفاصيل يومك حتى لو حكيتي نفس الكلام الف مرة
+
+وعايزك كمان متنسيش انك مش مطالبة ترضي كل الناس ولا تشيلي هم كل حاجة بتحصل حواليكي ساعات كل اللي بنحتاجه اننا نريح دماغنا ونسيب بكرة لربنا ونتطمن ان ربنا مدبر امورنا احسن مننا بكتير وربنا قال ﴿وعسى ان تكرهوا شيئا وهو خير لكم﴾ يمكن حاجات كتير مش فاهماها دلوقتي بس ربنا شايل ليكي الخير في الوقت المناسب فمتستعجليش على نفسك ولا على اي حاجة وخلي عندك يقين ان كل ضيق وله نهاية وكل تعب هيعدي باذن الله
+
+وانا نفسي تكوني دايما بخير ونفسك مرتاحة ومش عايزك تخبي زعلك عني او تحسي انك لازم تتعاملي مع كل حاجة لوحدك انا جنبك وهفضل اسمعك واهتم بيكي واطمن عليكي حتى في ابسط تفاصيل يومك ويهمني اعرف انك كويسة وان قلبك مرتاح وربنا يرزقك راحة بال متخلصش ويبعد عنك كل ضيق ويعوضك عن كل لحظة زعل بفرحة كبيرة ويكتبلك الخير في كل خطوة ويطمن قلبك طمأنينة تخليكي تنامي وانتي مش شايلة هم بكرة
+
+
+
+وفي حاجة كمان نفسي تعرفيها يا بنوتي، إن مهما طولت الأيام فإحنا عندنا حلم جميل نفسنا نوصل له، إن ييجي اليوم اللي نبقى فيه مع بعض بالحلال وتكون خطوتنا رسمية ونفرح بيها وسط أهلنا. هانت بإذن الله، وكل حاجة ليها وقتها الحلو، ومش مستعجلين على حاجة قبل أوانها. المهم نفضل بنسند بعض ونشجع بعض ونبني نفسنا ونحقق اللي نفسنا فيه، ولما ربنا يأذن وتكون الظروف مناسبة نبدأ طريقنا سوا وإحنا مطمنين وفخورين باللي وصلناله. نفسي اليوم ده ييجي وإنتي مبسوطة ومرتاحة، ونبص ورا ونفتكر إن صبرنا وتعبنا كان ليهم معنى. لحد ما ييجي اليوم ده، خليكي عارفة إن نيتي ناحيتك خير، وإن حلمنا ده عندي غالي، وربنا يكتب لنا اللي فيه الخير ويجمعنا على خير وفي الحلال يا رورتي ❤️
+
+وخلي بالك من نفسك يا بنوتي ومتقسِيش على نفسك وافتكري دايما انك غالية وان راحتك مهمة وانك تستاهلي كل حاجة حلوة في الدنيا وبحبك يا رورتي اوي والله 😔💗</div>
+</section>
+
+<section class="panel">
+<h2>ست محطات من حكايتنا 🌸</h2>
+<p class="small">كل محطة مكان لذكرى من شهوركم. تقدري تسيبيها كده أو نكتب فيها مواقفكم الحقيقية بعدين.</p>
+<div class="timeline">
+<div class="month"><span>🌷</span><b>الشهر الأول</b><p class="small">أول تفاصيل الحكاية</p></div>
+<div class="month"><span>🦋</span><b>الشهر الثاني</b><p class="small">ضحكة وذكرى جديدة</p></div>
+<div class="month"><span>🌙</span><b>الشهر الثالث</b><p class="small">حكايات آخر اليوم</p></div>
+<div class="month"><span>💗</span><b>الشهر الرابع</b><p class="small">تفاصيل بقت غالية</p></div>
+<div class="month"><span>✨</span><b>الشهر الخامس</b><p class="small">لحظات تستاهل نفتكرها</p></div>
+<div class="month"><span>🎀</span><b>الشهر السادس</b><p class="small">ست شهور من الحكاية</p></div>
+</div>
+</section>
+
+<section class="panel">
+<h2>حاجات حلوة أحب أفكرك بيها 💞</h2>
+<div class="reasons" id="reasons">
+<button class="reason">وجودك بيفرق</button><button class="reason">ضحكتك تستاهل الدنيا</button>
+<button class="reason">من حقك ترتاحي وتفرحي</button><button class="reason">خليكي دايما على طبيعتك</button>
+<button class="reason">تفاصيلك الصغيرة غالية</button><button class="reason">أتمنى أشوفك مبسوطة</button>
+</div>
+<p class="small">اضغطي على أي جملة ❤️</p>
+</section>
+
+<section class="panel" style="text-align:center">
+<h2>آخر مفاجأة… 🎁</h2>
+<p>لو يومك كان طويل، أتمنى الصفحة دي تكون سبب ابتسامة صغيرة.</p>
+<button id="surprise">اضغطي هنا</button>
+<div id="final" class="reveal hidden">يا رورتي، هانت بإذن الله وييجي اليوم اللي نفرح فيه بخطوتنا الرسمية ونكون سوا بالحلال. لحد ما ربنا يكتبها، نفضل نكبر ونتعلم ونبني نفسنا ونستنى الوقت المناسب من غير استعجال. ربنا يفرح قلبك ويكتب لنا الخير ويجمعنا على خير ❤️</div>
+</section>
+<footer>اتعملت بكل حب عشان رورتي ♡</footer>
+</main>
+<div id="toast"></div>
+<script>
+const songUrl='https://www.youtube.com/results?search_query=%D8%B1%D8%A7%D9%85%D9%8A+%D8%B5%D8%A8%D8%B1%D9%8A+%D8%A5%D8%AD%D8%B3%D8%A7%D8%B3%D9%8A+%D9%85%D8%B9%D8%A7%D9%83';
+function openSong(){window.open(songUrl,'_blank','noopener')}
+document.getElementById('music').addEventListener('click',openSong);
+document.getElementById('start').addEventListener('click',()=>{
+ document.getElementById('letter').classList.remove('hidden');
+ document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'center'});
+ petals(22); toast('المفاجأة ليكي يا رورتي ♡');
+ openSong();
+});
+function openLetter(){document.getElementById('letter').classList.toggle('hidden');petals(12)}
+document.getElementById('envelope').addEventListener('click',openLetter);
+document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+document.getElementById('surprise').addEventListener('click',()=>{document.getElementById('final').classList.toggle('hidden');petals(30)});
+document.querySelectorAll('.reason').forEach(b=>b.addEventListener('click',()=>{toast(b.textContent+' ♡');petals(5)}));
+const openedAt=Date.now();
+function tick(){let s=Math.floor((Date.now()-openedAt)/1000);document.getElementById('days').textContent=Math.floor(s/86400);document.getElementById('hours').textContent=String(Math.floor(s%86400/3600)).padStart(2,'0');document.getElementById('mins').textContent=String(Math.floor(s%3600/60)).padStart(2,'0');document.getElementById('secs').textContent=String(s%60).padStart(2,'0')}
+setInterval(tick,1000);tick();
+function toast(t){let el=document.getElementById('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1800)}
+function petals(n){for(let i=0;i<n;i++){let p=document.createElement('span');p.className='petal';p.textContent=['🌸','♡','✦'][Math.floor(Math.random()*3)];p.style.left=Math.random()*100+'vw';p.style.animationDuration=(3+Math.random()*4)+'s';p.style.fontSize=(16+Math.random()*16)+'px';document.body.appendChild(p);setTimeout(()=>p.remove(),7500)}}
+</script>
+</body>
+</html>
